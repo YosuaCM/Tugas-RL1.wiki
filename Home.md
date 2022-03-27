@@ -8,10 +8,18 @@
 |Yosua Chrisarga Manuntun Marpaung|Better|
 
 ## Soal
-# 1. Cari dan tuliskan satu contoh aplikasi/implementasi RL dibidang anda!
-# 2. Jelaskan secara singkat mengapa aplikasi tersebut merupakan aplikasi berbasis RL, jelaskan berdasarkan kesesuaian dengan karakteristik RL!
-# 3. Dari aplikasi tersebut, tentukan (a) Objective (b) State (c) Action (d) Reward (e) Termination.
-# 4. Berdasarkan 3 contoh diatas, utarakan/jelaskan pemahaman anda tentang RL, terkait karakteristik, derajat kemudahan/kesulitan untuk diaplikasikan menyelesaikan masalah riil dst.
+1. Cari dan tuliskan satu contoh aplikasi/implementasi RL dibidang anda!
+2. Jelaskan secara singkat mengapa aplikasi tersebut merupakan aplikasi berbasis RL, jelaskan berdasarkan kesesuaian dengan karakteristik RL!
+3. Dari aplikasi tersebut, tentukan (a) Objective (b) State (c) Action (d) Reward (e) Termination.
+4. Berdasarkan 3 contoh diatas, utarakan/jelaskan pemahaman anda tentang RL, terkait karakteristik, derajat kemudahan/kesulitan untuk diaplikasikan menyelesaikan masalah riil dst.
 
 ## Jawaban
-# 1.
+1. Permainan Tic Tac Toe
+Permainan ini merupakan permainan sederhana dimana terdapat 9 kotak yang terdiri dari 3x3 dan untuk memenangkanya pemain harus mengisi 3 (tiga) kotak secara horizonta, vertical, maupun diagonal.
+![image](https://user-images.githubusercontent.com/90274542/160291600-72d92f23-db90-4c29-8d6f-1f6640a4571e.png)
+2. saya memilih implementasi permainan Tic Tac Toe game karena bot dapat mempelajari permainan ini menggunakan algoritma pada Reinforcement Learning
+3. a. Objective   : Memenangkan Permainan
+   b. State       : 
+   c. Action      : 
+   d. Reward      : Poin Kemenangan
+   e. Termination : 
