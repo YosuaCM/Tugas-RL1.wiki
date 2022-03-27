@@ -18,8 +18,4 @@
 Permainan ini merupakan permainan sederhana dimana terdapat 9 kotak yang terdiri dari 3x3 dan untuk memenangkanya pemain harus mengisi 3 (tiga) kotak secara horizonta, vertical, maupun diagonal.
 ![image](https://user-images.githubusercontent.com/90274542/160291600-72d92f23-db90-4c29-8d6f-1f6640a4571e.png)
 2. saya memilih implementasi permainan Tic Tac Toe game karena bot dapat mempelajari permainan ini menggunakan algoritma pada Reinforcement Learning
-3. a. Objective   : Memenangkan Permainan
-   b. State       : 
-   c. Action      : 
-   d. Reward      : Poin Kemenangan
-   e. Termination : 
+3. * 
