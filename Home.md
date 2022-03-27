@@ -1,5 +1,5 @@
-##Anggota
+## Anggota
 | Nama      | Kelas |
 | ----------- | ----------- |
-| 09-09-2021      | 0.0      |
-| 30-09-2021   | 0.1        |
+|Dinda Ayu Ningtyas|Persevere|
+|Eka Feriyando|Alan Turing|
